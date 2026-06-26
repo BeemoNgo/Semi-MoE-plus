@@ -6,7 +6,9 @@ This repository contains a modular semi-supervised Mixture-of-Experts framework 
 - Signed Distance Function expert for spatial distance information 
 - Boundary expert for gland contour localization 
 - Skeleton-Aware Distance Transform expert for internal structure and connectivity 
+
 The expert features are combined using the Multi-Task Spatial Channel Mixture module, which produces task-specific routing weights at each spatial location. 
+
 The framework also includes RECAP, a dynamic loss-balancing strategy that adjusts task weights according to their relative optimization progress. 
 ## Framework 
 ![Overview of the proposed framework](pipeline.png) 

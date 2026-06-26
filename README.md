@@ -1,4 +1,4 @@
-# Semi-MoE: Mixture-of-Experts meets Semi-Supervised Histopathology Segmentation
+# Semi-MoE+: A Modular Mixture-of-Experts Framework for Semi-Supervised Histopathology Segmentation
 
 ## Overview 
 This repository contains a modular semi-supervised Mixture-of-Experts framework for histopathology image segmentation. The framework combines multiple task-specific experts to learn complementary structural information from both labeled and unlabeled images. The current implementation includes four experts: 
@@ -10,7 +10,6 @@ The expert features are combined using the Multi-Task Spatial Channel Mixture mo
 The framework also includes RECAP, a dynamic loss-balancing strategy that adjusts task weights according to their relative optimization progress. 
 ## Framework 
 ![Overview of the proposed framework](pipeline.png) 
-The proposed framework contains three main components: 1. A multi-expert architecture for learning complementary geometric representations 2. A spatial gating module for per-pixel expert routing and feature fusion 3. A dynamic task-balancing strategy for multi-task optimization
 ---
 
 ## Data Preparation
